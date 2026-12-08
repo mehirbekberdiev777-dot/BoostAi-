@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d14">
+  <title>BoostAi — твой ИИ-помощник</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">B</div><span>Boost<span class="accent">Ai</span></span></div>
+      <button class="new-chat" id="newChat">＋ Новый чат</button>
+      <div class="side-label">ТВОИ ЧАТЫ</div>
+      <div id="history" class="history"></div>
+      <div class="side-bottom"><span class="status-dot"></span> BoostAi готов к работе</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Открыть меню">☰</button>
+        <div class="model-pill"><span class="status-dot"></span> BoostAi <span class="model-sub">· AI Chat</span></div>
+        <button class="clear-btn" id="clearChat" title="Очистить чат">Очистить</button>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="orb"><span>B</span></div>
+          <p class="eyebrow">ТВОЙ УМНЫЙ ПОМОЩНИК</p>
+          <h1>Привет! Я <span class="gradient">BoostAi</span></h1>
+          <p class="welcome-sub">Чем могу помочь сегодня?</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Объясни простыми словами, что такое искусственный интеллект."><b>✦</b><span>Объяснить сложную тему<small>Простыми и понятными словами</small></span></button>
+            <button class="suggestion" data-prompt="Помоги придумать интересную идею для проекта."><b>⌘</b><span>Придумать идею<small>Для проекта или творчества</small></span></button>
+            <button class="suggestion" data-prompt="Составь план изучения программирования для новичка."><b>⌁</b><span>Помочь с учёбой<small>План, объяснение, практика</small></span></button>
+            <button class="suggestion" data-prompt="Напиши простой пример HTML и объясни его."><b>‹/›</b><span>Написать код<small>С объяснением каждого шага</small></span></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <div class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="Напиши сообщение BoostAi..." aria-label="Сообщение"></textarea>
+          <button class="send" id="send" type="submit" aria-label="Отправить">↑</button>
+        </form>
+        <p class="disclaimer">BoostAi может ошибаться. Проверяй важную информацию.</p>
+      </div>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
