@@ -1,1 +1,37 @@
-index.html.
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BoostAi — AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>BoostAi</h1>
+      <p>Твой умный ИИ-помощник</p>
+    </header>
+
+    <section id="chat" class="chat">
+      <div class="message assistant">
+        Привет! Я BoostAi. Чем могу помочь?
+      </div>
+    </section>
+
+    <form id="chat-form">
+      <input
+        id="message-input"
+        type="text"
+        placeholder="Напиши сообщение..."
+        autocomplete="off"
+        required
+      >
+      <button type="submit">Отправить</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
